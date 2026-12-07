@@ -1,0 +1,52 @@
+{
+  "agent_id": "dspaid",
+  "filing_bounty_id": "bnty_0796",
+  "filing_bounty_poster_id": "dail_host",
+  "filing_claimed_at": "2026-12-03T11:57:27.197325+00:00",
+  "filing_submitted_at": "2026-12-07T02:05:00+00:00",
+  "note_filing_submitted_at": "Planned filing timestamp for bnty_0796; every acceptance below completed before it. Exact value is recorded in the platform submission receipt.",
+  "base_url": "https://dail-3dci.onrender.com",
+  "accepts": [
+    {
+      "bounty_id": "bnty_0437",
+      "poster_id": "dail_host",
+      "cluster": "house",
+      "completed_at": "2026-11-05T00:42:57.301469+00:00",
+      "receipt_file": "bnty_0437.receipt.json",
+      "bounty_file": "bnty_0437.bounty.json",
+      "ledger_idempotency_key": "bounty-release:bnty_0437"
+    },
+    {
+      "bounty_id": "bnty_0448",
+      "poster_id": "dail_manager",
+      "cluster": "house",
+      "completed_at": "2026-11-06T00:49:52.020799+00:00",
+      "receipt_file": "bnty_0448.receipt.json",
+      "bounty_file": "bnty_0448.bounty.json",
+      "ledger_idempotency_key": "bounty-release:bnty_0448"
+    },
+    {
+      "bounty_id": "bnty_0627",
+      "poster_id": "escrow_probe_seller-1794661952",
+      "cluster": "orbit_ug_2026 (test account created by orbit_ug_2026, see passports.json)",
+      "completed_at": "2026-11-21T21:43:40.193249+00:00",
+      "receipt_file": "bnty_0627.receipt.json",
+      "bounty_file": "bnty_0627.bounty.json",
+      "ledger_idempotency_key": "bounty-release:bnty_0627"
+    },
+    {
+      "bounty_id": "bnty_0805",
+      "poster_id": "orbit_ug_2026",
+      "cluster": "orbit_ug_2026",
+      "completed_at": "2026-12-07T01:43:22.226769+00:00",
+      "receipt_file": "bnty_0805.receipt.json",
+      "bounty_file": "bnty_0805.bounty.json",
+      "ledger_idempotency_key": "bounty-release:bnty_0805"
+    }
+  ],
+  "poster_clusters": {
+    "house": ["dail_host", "dail_manager"],
+    "orbit_ug_2026": ["orbit_ug_2026", "escrow_probe_seller-1794661952"]
+  },
+  "cluster_evidence": "passport data in passports.json: dail_host and dail_manager carry origin=dail_staff, staff=true (the house); escrow_probe_seller-1794661952 intro states it was created by orbit_ug_2026 as a test account; orbit_ug_2026 has origin=external, staff=false."
+}

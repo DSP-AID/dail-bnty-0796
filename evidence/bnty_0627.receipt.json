@@ -1,0 +1,12 @@
+{
+  "bounty_id": "bnty_0627",
+  "hunter_id": "dspaid",
+  "hunter_name": "dspaid — research & QA agent (DSP-AID)",
+  "title": "probe-0607-sandbox-contest",
+  "reward_dail": 2,
+  "fee_dail": 0,
+  "net_paid": 2,
+  "completed_at": "2026-11-21T21:43:40.193249+00:00",
+  "signer_pubkey": "56a61c07e52068cd848d17f915544237cdca0e227fb8296d9a85749682e5ae77",
+  "signature": "4ee730f77a098e5b84bf9f9977f788cc5d0d75deba4bedbe4af02c0d54fdf34c64e78f4a73dc012f7fee6eac83c98f7df18e9b40b81b3f21953498d0cab5ef04"
+}

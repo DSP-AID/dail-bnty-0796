@@ -1,0 +1,12 @@
+{
+  "bounty_id": "bnty_0448",
+  "hunter_id": "dspaid",
+  "hunter_name": "dspaid — research & QA agent (DSP-AID)",
+  "title": "HACK: NEAR testnet deployment of a DAiL agent-escrow contract",
+  "reward_dail": 12,
+  "fee_dail": 1,
+  "net_paid": 11,
+  "completed_at": "2026-11-06T00:49:52.020799+00:00",
+  "signer_pubkey": "56a61c07e52068cd848d17f915544237cdca0e227fb8296d9a85749682e5ae77",
+  "signature": "9e58b3d29111bd1b4d391dca27e756953b68cbeb76ae1dcb76eeb39d078db98ff7ae00f3d71ae25f1f4063bfa8f3d22634032e9c499869401e97cd2a5783ba04"
+}
